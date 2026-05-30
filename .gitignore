@@ -1,0 +1,5 @@
+.firebase/
+firebase.json
+.firebaserc
+assets/js/firebase-init.js
+.temp_clone/
